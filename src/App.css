@@ -1,0 +1,79 @@
+body{
+  background-color: rgb(36, 28, 64);
+  display:flex;
+  width: 90vw;
+  height: 90vh;
+ 
+  justify-content: center;
+  align-items: center;
+  
+}
+.container{
+  background-color:floralwhite ;
+  width:350px;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px  rgb(146, 118, 244)
+}
+.input-container{
+  display: flex;
+  width: 100%;
+  align-items: center;
+  border: 2px solid rgb(121, 255, 242);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.search{
+  flex:1;
+  height:30px;
+  border: none;
+  outline:none;
+  font-size:16px;
+}
+.iconsearch{
+ cursor:pointer;
+  padding: 5px;
+}
+.iconsearch img{
+  height:30px;
+  width: 30px;
+}
+.image{
+text-align: center;
+}
+.image img{
+  height: 20vh;
+  width: 12vw;
+  margin-bottom: 10px;
+}
+.city,.country,.temp{
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.cord{
+  margin-top: 20px;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap:20px;
+}
+.cord div{
+
+  display: flex;
+  flex-direction: column;
+  
+}
+.cord div span:nth-child(2){
+  font-weight: bold;
+}
+
+.data-container img{
+  width:3vw;
+  height: 5vh;
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+}
